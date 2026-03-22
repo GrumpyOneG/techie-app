@@ -1,0 +1,55 @@
+{
+  "app": {
+    "name": "Techie"
+  },
+  "onboarding": {
+    "title": "Vítejte v Techie",
+    "subtitle": "Vyberte si oblasti zájmu",
+    "description": "Zvolte témata, o kterých se chcete učit. Můžete je kdykoli změnit.",
+    "done": "Hotovo",
+    "skip": "Přeskočit"
+  },
+  "tabs": {
+    "forYou": "Pro Vás",
+    "explore": "Objevit",
+    "courses": "Kurzy",
+    "settings": "Nastavení"
+  },
+  "feed": {
+    "forYou": "Pro Vás",
+    "news": "Novinky",
+    "basedOnInterests": "Na základě vašich zájmů",
+    "latestNews": "Nejnovější technologické zprávy",
+    "readMore": "Číst více",
+    "noArticles": "Zatím žádné články. Zkuste přidat více témat!"
+  },
+  "topic": {
+    "clickForMore": "Klikněte pro více…",
+    "similarTopics": "Podobná témata",
+    "source": "Zdroj",
+    "randomTopic": "Náhodné téma"
+  },
+  "explore": {
+    "title": "Objevit",
+    "subtitle": "Objevte nová témata",
+    "allTopics": "Všechna témata"
+  },
+  "courses": {
+    "title": "Kurzy",
+    "subtitle": "Strukturované vzdělávací cesty",
+    "articles": "článků"
+  },
+  "settings": {
+    "title": "Nastavení",
+    "language": "Jazyk",
+    "topics": "Moje témata",
+    "about": "O aplikaci Techie",
+    "version": "Verze"
+  },
+  "common": {
+    "loading": "Načítání...",
+    "error": "Něco se pokazilo",
+    "retry": "Zkusit znovu",
+    "home": "Domů"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "app": {
+    "name": "Techie"
+  },
+  "onboarding": {
+    "title": "Welcome to Techie",
+    "subtitle": "Pick your areas of interest",
+    "description": "Choose the topics you want to learn about. You can always change these later.",
+    "done": "Done",
+    "skip": "Skip for now"
+  },
+  "tabs": {
+    "forYou": "For You",
+    "explore": "Explore",
+    "courses": "Courses",
+    "settings": "Settings"
+  },
+  "feed": {
+    "forYou": "For You",
+    "news": "News",
+    "basedOnInterests": "Based on your interests",
+    "latestNews": "Latest tech news",
+    "readMore": "Read more",
+    "noArticles": "No articles yet. Try adding more topics!"
+  },
+  "topic": {
+    "clickForMore": "Click for more…",
+    "similarTopics": "Similar topics",
+    "source": "Source",
+    "randomTopic": "Random Topic"
+  },
+  "explore": {
+    "title": "Explore",
+    "subtitle": "Discover new topics",
+    "allTopics": "All Topics"
+  },
+  "courses": {
+    "title": "Courses",
+    "subtitle": "Structured learning paths",
+    "articles": "articles"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "topics": "My Topics",
+    "about": "About Techie",
+    "version": "Version"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "home": "Home"
+  }
+}
